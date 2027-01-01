@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ff4fa3&height=180&section=header&text=Amrita&fontColor=ffffff&fontSize=60" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=FF4FA3&center=true&vCenter=true&width=600&lines=Backend+%26+Full+Stack+Developer;HackArena+2.0+Delhi+Zonal+Winner;Open+Source+Contributor+%40+openMF" alt="intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=FF4FA3&center=true&vCenter=true&width=600&lines=Backend+%26+Full+Stack+Developer;Open+Source+Contributor+%40+openMF" alt="intro"/>
 </p>
 
 ### `GET /amrita`
